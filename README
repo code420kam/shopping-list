@@ -1,0 +1,97 @@
+# Shopping List (Full Stack Coding Task)
+
+Full Stack Anwendung zur Verwaltung einer Einkaufsliste (React + TypeScript + Express + MongoDB).
+Dieses Repository enthält zwei getrennte Projekte:
+
+* **Client** (`/client`) – React UI (Vite, MUI)
+* **Server** (`/server`) – REST API (Express, TypeScript, MongoDB/Mongoose)
+
+Detaillierte Dokumentation:
+
+Client README: [client/README.md](./client/README.md)  
+Server README: [server/README.md](./server/README.md)
+
+## Inhaltsverzeichnis
+
+* [Überblick](#überblick)
+* [Voraussetzungen](#voraussetzungen)
+* [Setup Lokal (Development)](#setup-lokal-development)
+* [Setup via Docker Compose](#setup-via-docker-compose)
+* [Wichtige Hinweise](#wichtige-hinweise)
+* [Weiterführende Doku](#weiterführende-doku)
+
+## Überblick
+
+Funktionalität:
+
+* Items anlegen (Name + Menge/Einheit)
+* Items als „gekauft“ markieren (Checkbox, durchgestrichen)
+* Items löschen
+* Duplikat-Logik: existierender Eintrag wird aktualisiert (Menge wird kombiniert)
+* Optimistische UI-Updates + Fehlerbenachrichtigungen
+
+## Voraussetzungen
+
+* Node.js **20+**
+* npm
+* MongoDB (lokal) **oder** Docker Desktop
+
+## Setup Lokal (Development)
+
+### 1) MongoDB starten (empfohlen via Docker)
+
+```bash
+docker run -d --name mongo-dev -p 27017:27017 mongo:7
+```
+
+### 2) Server konfigurieren (.env)
+
+Im Ordner `server/` eine `.env` anlegen (siehe `server/README.md` für Details)
+
+### 3) Server starten
+
+```bash
+cd server
+npm install
+npm run dev
+```
+
+API läuft auf: `http://localhost:4000`
+
+### 4) Client starten
+
+```bash
+cd client
+npm install
+npm run dev
+```
+
+UI läuft auf: `http://localhost:5173`
+
+## Setup via Docker Compose
+
+Wenn du alles containerisiert starten willst:
+
+```bash
+docker compose up --build
+```
+
+Je nach Compose-Konfiguration:
+
+* Client (UI): typischerweise `http://localhost:8080`
+* Server (API): typischerweise `http://localhost:4000`
+
+Hinweis: Falls Ports bereits belegt sind (z. B. 4000/27017), entweder laufende Prozesse/Container stoppen oder Ports im Compose anpassen.
+
+## Wichtige Hinweise
+
+* `server/.env` ist **nicht** Teil des Repos. Nutze eine `.env.example` als Vorlage.
+* Für Details zu Endpunkten, Datenmodell und weiteren Informationen siehe:
+
+  * [client/README.md](./client/README.md)  
+  * [server/README.md](./server/README.md)
+
+## Weiterführende Doku
+
+* Client Dokumentation: [client/README.md](./client/README.md)  
+* Server Dokumentation: [server/README.md](./server/README.md)
