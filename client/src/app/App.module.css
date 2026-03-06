@@ -1,0 +1,141 @@
+.app {
+  height: 100vh;
+  width: 100vw;
+  background-color: var(--mui-palette-background-default);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  overflow: hidden;
+}
+
+.appBar {
+  width: 100%;
+  max-width: 100vw;
+}
+
+.toolbar {
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.toolbarDesktop {
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+.container {
+  padding-top: 16px;
+  padding-bottom: 16px;
+  padding-left: 16px;
+  padding-right: 16px;
+  width: 100%;
+  max-width: 100vw;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.containerDesktop {
+  padding-top: 32px;
+  padding-bottom: 32px;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+.card {
+  border-radius: 12px;
+  margin-bottom: 24px;
+}
+
+.listCard {
+  border-radius: 12px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.cardContent {
+  padding: 16px;
+}
+
+.cardContentDesktop {
+  padding: 24px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+.submitButton {
+  align-self: flex-start;
+  margin-top: 8px;
+}
+
+.submitButtonMobile {
+  align-self: stretch;
+  width: 100%;
+}
+
+.list {
+  flex: 1;
+  overflow-y: auto;
+  min-height: 0;
+  max-height: 400px;
+}
+
+.listItemMobile {
+  padding-left: 8px;
+  padding-right: 8px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.checkbox {
+  margin-right: 8px;
+}
+
+.checkboxMobile {
+  margin-right: 4px;
+}
+
+.itemTextPrimary {
+  text-decoration: none;
+}
+
+.itemTextPrimaryBought {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.itemTextPrimaryMobile {
+  font-size: 0.875rem;
+}
+
+.itemTextSecondary {
+  font-size: 0.75rem;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.itemTextSecondaryMobile {
+  font-size: 0.6875rem;
+}
+
+.snackbar {
+  bottom: 16px;
+}
+
+.snackbarDesktop {
+  bottom: 24px;
+}
+
+.snackbarAlert {
+  width: 100%;
+}
+
+.snackbarAlertDesktop {
+  max-width: 600px;
+}
